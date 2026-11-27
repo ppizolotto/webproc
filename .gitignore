@@ -1,0 +1,18 @@
+# uploads feitos durante o uso (mantém apenas os exemplos)
+app/uploads/fotos/*
+!app/uploads/fotos/.gitkeep
+app/uploads/editais/*
+!app/uploads/editais/exemplo.pdf
+
+# backups gerados pelo painel
+*.sql.bak
+webproc-backup-*.sql
+
+# documento original de trabalho (fica só local)
+*.doc
+*.docx
+
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

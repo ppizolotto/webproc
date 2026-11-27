@@ -1,0 +1,102 @@
+/* WEBPROC — visual inspirado nas telas de 2006 (Verdana, cinza claro, banner azul). */
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 13px; color: #000; }
+.pagina { max-width: 780px; margin: 0 auto; }
+a { color: #000; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.banner { display: flex; align-items: center; gap: 16px; padding: 8px 0; position: relative; }
+.banner-texto { background: #173a6a; color: #fff; padding: 14px 22px; flex: 1; display: flex; flex-direction: column; font-family: Arial, Helvetica, sans-serif; font-size: 20px; line-height: 1.1; }
+.sigla { font-family: Arial, Helvetica, sans-serif; font-size: 44px; color: #173a6a; letter-spacing: 2px; min-width: 150px; text-align: center; }
+.sair { font-size: 20px; color: #fff; background: #c9302c; border-radius: 4px; padding: 0 6px; }
+.sair:hover { text-decoration: none; }
+
+main { min-height: 380px; padding: 6px 0 20px; }
+.rodape { border: 1px solid #e6e6e6; text-align: center; font-size: 10px; padding: 4px; }
+.rodape small { display: block; color: #777; font-size: 9px; }
+
+h1 { font-size: 15px; text-align: center; border: 1px solid #e6e6e6; padding: 4px; margin: 6px 0 12px; }
+h2 { font-size: 13px; background: #e6e6e6; border: 1px solid #ccc; text-align: center; padding: 3px; margin: 14px 0 6px; font-weight: normal; }
+
+/* Tela inicial (Figura 11) */
+.inicio { display: flex; gap: 30px; align-items: center; min-height: 340px; }
+.menu-inicial, .lista-cursos { list-style: none; padding: 0; margin: 0; }
+.menu-inicial li, .lista-cursos li { padding: 4px 0; font-size: 13px; }
+.lista-cursos { flex: 1; }
+.icone { display: inline-block; min-width: 34px; text-align: right; margin-right: 6px; }
+.noticias { border: 1px solid #e6e6e6; padding: 6px 10px; margin-top: 10px; font-size: 11px; }
+
+/* Formulários (Figura 7) */
+.grade { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px 8px; align-items: end; }
+.grade .c1 { grid-column: span 1; } .grade .c2 { grid-column: span 2; } .grade .c3 { grid-column: span 3; }
+.grade .c4 { grid-column: span 4; } .grade .c6 { grid-column: span 6; }
+label.rot { display: block; background: #e6e6e6; border: 1px solid #ccc; text-align: center; padding: 2px; margin-bottom: 3px; font-size: 12px; }
+input[type=text], input[type=password], input[type=date], input[type=number], input[type=email], select, textarea {
+  width: 100%; font: inherit; font-size: 12px; padding: 2px 3px; border: 1px solid #a5acb2; }
+.dica { color: #c00; font-size: 9px; }
+.radios label { margin-right: 12px; }
+.botoes { margin-top: 12px; background: #e6e6e6; border: 1px solid #ccc; padding: 4px; text-align: right; }
+button, .botao { font: inherit; font-size: 12px; padding: 2px 10px; border: 1px solid #666; background: #f0f0f0; cursor: pointer; color: #000; display: inline-block; }
+.erros { color: #c00; border: 1px solid #c00; padding: 6px 10px; font-size: 11px; }
+.caixa-login { width: 300px; margin: 60px auto; border: 1px solid #e6e6e6; padding: 10px; }
+.caixa-login .linha { display: flex; align-items: center; margin: 6px 0; }
+.caixa-login .linha label { width: 70px; text-align: right; margin-right: 6px; }
+.caixa-login h2 { background: #173a6a; color: #fff; font-weight: bold; }
+
+.aviso { padding: 6px 10px; border: 1px solid; font-size: 12px; }
+.aviso-ok { color: #2a6b2a; border-color: #2a6b2a; background: #eef7ee; }
+.aviso-erro { color: #c00; border-color: #c00; background: #fbeeee; }
+
+/* Gráfico (Figura 14) */
+.grafico-curso { margin-bottom: 14px; }
+.grafico-curso .titulo { font-size: 10px; font-weight: bold; text-transform: uppercase; }
+.grafico-curso .numeros { display: flex; gap: 6px; align-items: center; font-size: 10px; margin: 3px 0; }
+.grafico-curso .numeros b { border: 2px outset #e6e6e6; padding: 0 8px; font-size: 12px; }
+.grafico-curso .barra-linha { display: flex; align-items: center; }
+.barra { height: 18px; background: linear-gradient(#7fb6e8, #2f6fb3); border: 1px solid #245; min-width: 2px; }
+
+/* Tabelas (Figura 18) */
+table.lista { width: 100%; border-collapse: separate; border-spacing: 2px; font-size: 12px; }
+table.lista th { background: #173a6a; color: #fff; padding: 3px; }
+table.lista td { border: 1px solid #ccc; padding: 3px 5px; }
+table.lista td.c { text-align: center; font-size: 10px; }
+.vermelho { color: #c00; } .verde { color: #2a6b2a; }
+.acoes { white-space: nowrap; text-align: center; }
+.acoes form { display: inline; }
+.acoes button { border: 0; background: none; padding: 0 3px; font-size: 14px; }
+
+/* Painel admin */
+.abas { display: flex; flex-wrap: wrap; gap: 2px; }
+.abas a { flex: 1; border: 1px solid #bbb; padding: 3px 2px; font-size: 11px; text-align: center; white-space: nowrap; }
+.abas a.ativa { background: #e6e6e6; font-weight: bold; }
+.bemvindo { border: 1px solid #ccc; font-size: 10px; padding: 2px 4px; margin: 3px 0 8px; }
+.filtros { display: flex; flex-wrap: wrap; gap: 6px; align-items: end; border: 1px solid #e6e6e6; padding: 6px; margin-bottom: 8px; }
+.filtros > div { min-width: 140px; }
+.total { text-align: right; font-weight: bold; margin-top: 6px; }
+
+/* Fichas para impressão (Figuras 8 e 9) */
+.ficha { border: 1px solid #000; padding: 6px 10px; margin-bottom: 8px; position: relative; }
+.ficha .cab { text-align: center; font-weight: bold; font-family: Arial, sans-serif; }
+.ficha .faixa { background: #000; color: #fff; text-align: center; font-weight: bold; padding: 2px; margin: 4px 0; }
+.ficha .numero { position: absolute; right: 8px; top: 8px; border: 1px solid #000; background: #ddd; padding: 3px 8px; text-align: center; font-weight: bold; font-family: Arial, sans-serif; }
+.ficha .campo { display: inline-block; vertical-align: top; margin: 3px 1% 3px 0; }
+.ficha .campo span { display: block; background: #e6e6e6; border: 1px solid #bbb; font-size: 10px; text-align: center; }
+.ficha .campo div { padding: 2px 4px; min-height: 18px; }
+.ficha .obs { background: #000; color: #fff; font-size: 10px; text-align: center; padding: 3px; margin-top: 6px; }
+.ficha .foto { position: absolute; right: 10px; bottom: 40px; width: 90px; height: 120px; border: 1px solid #000; display: flex; align-items: center; justify-content: center; font-size: 10px; overflow: hidden; }
+.ficha .foto img { width: 100%; height: 100%; object-fit: cover; }
+.recorte { border-top: 2px dashed #000; margin: 10px 0; text-align: center; font-size: 10px; }
+.assinaturas { display: flex; justify-content: space-between; margin-top: 40px; font-size: 10px; }
+.assinaturas span { border-top: 1px solid #000; width: 30%; text-align: center; padding-top: 2px; }
+.so-tela { margin: 8px 0; }
+@media print {
+  .so-tela, .banner, .rodape, .abas, .bemvindo { display: none !important; }
+  .pagina { max-width: none; }
+}
+@media (max-width: 640px) {
+  .inicio { flex-direction: column; align-items: flex-start; }
+  .grade { grid-template-columns: 1fr 1fr; }
+  .grade > * { grid-column: span 2 !important; }
+  .banner-texto { font-size: 15px; } .sigla { font-size: 28px; min-width: 0; }
+}
+td.c form button { border: 0; background: none; padding: 0; font-size: 10px; }
